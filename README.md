@@ -1,19 +1,42 @@
 Hi there<img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> 
 
-I design scalable full-stack web solutions using end-to-end modern application architectures, bringing independent digital initiatives and software to life with active contributions to the open-source ecosystem. I deliver high-value results in software development, database optimization, cloud infrastructures, and automation processes using advanced Git workflows.
+I am a Software Developer specializing in Backend and Full Stack Development, building scalable software solutions, modern web applications, SaaS products, and integrated digital systems.
 
-▪️ Technical Skills: C, C++, C#, Java, HTML5, CSS3, Bootstrap, JavaScript, TypeScript, Angular, React / Next.js, PHP, MATLAB and Python (FastAPI).
+With a broad technical background, I work across the entire software development lifecycle, from backend architecture and API development to frontend engineering, database optimization, cloud infrastructure, and automation. I focus on developing maintainable, scalable, and efficient solutions using modern software engineering practices.
 
-📎 Modern Architecture & .NET Expertise: LINQ & Dapper architectures, Authentication & Authorization, Localization, Caching, Logging mechanisms, Filters, Middleware structures, Dependency Injection, Object Mapping, and Background Jobs within the .NET ecosystem.
+▪️ Technical Skills & Technologies
 
-▪️ Services & Real-Time Systems: Web API, RESTful API integrations, SOAP/WSDL web services, and SignalR-based real-time WebSocket applications.
+C, C++, C#, Java, Python (FastAPI), PHP, JavaScript, TypeScript, HTML5, CSS3, Bootstrap, Angular, React, and Next.js.
 
-▪️ SaaS Ventures & Products: Multi-tenant SaaS-architected web applications Odak - TaskMaster, ArbitrageVision,  alongside modern web and automation projects.
+▪️ Backend Engineering & .NET Ecosystem
 
-▪️ Database & Cloud: PostgreSQL, MS SQL Server, MySQL, MS Access, Microsoft Azure, and modern cloud deployment processes.
+ASP.NET Core, LINQ, Dapper, Entity Framework, RESTful APIs, Authentication & Authorization, Dependency Injection, Middleware, Filters, Object Mapping, Caching, Logging, Localization, and Background Jobs.
 
-Beyond technology, I position learning, mathematics, literature, and software philosophy at the core of my life. I am also the author of two books: “En Zor Rakip 'Sensin'” and “Bütün Eskileri Eskici Alır mı?”. I believe that mathematics is the language of the universe and literature is the cornerstone of culture. I continue to share my creative journey through digital platforms and my column writings.
+▪️ Software Architecture & Integration
 
+Clean Architecture, API Design, RESTful API Integrations, SOAP/WSDL Web Services, SignalR, Real-Time Applications, and enterprise system integrations.
+
+▪️ SaaS Ventures & Digital Products
+
+Designing and developing multi-tenant SaaS applications and independent digital products, including Odak – TaskMaster and ArbitrageVision, alongside modern web development and automation projects.
+
+▪️ Mobile Applications
+
+EvdeNeVar? – Smart Kitchen, an Android application published on Google Play.
+
+▪️ Browser Extensions
+
+SnapStudio – Screenshot & Code Visualization Studio and LinkClean – Clean & Share URLs. Two free Chrome extensions published on the Chrome Web Store, focused on productivity, workflow optimization, and user experience.
+
+▪️ Databases & Cloud Technologies
+
+PostgreSQL, Microsoft SQL Server, MySQL, Microsoft Access, Microsoft Azure, database optimization, and cloud deployment processes.
+
+Beyond software engineering, I have a strong interest in mathematics, literature, philosophy, and continuous learning. I am also the author of two books: "En Zor Rakip 'Sensin'" and "Bütün Eskileri Eskici Alır mı?".
+
+I believe mathematics is the language of the universe and literature is one of the foundations of culture. Alongside my work in technology, I continue to develop my writing projects and share my perspectives through digital platforms and column publications.
+
+Always interested in meaningful software engineering challenges, innovative technologies, and opportunities to build impactful digital products.
 
 <h3 align="left">Connect with me:</h3>
 <table>
